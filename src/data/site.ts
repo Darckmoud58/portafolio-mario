@@ -1,10 +1,10 @@
 export const site = {
   name: 'Mario Glez',
   handle: 'Darckmoud58',
-  role: 'Desarrollador web',
-  tagline: 'Minimal. Interactive. A little unexpected.',
+  role: 'Ingeniero de experiencias web',
+  tagline: 'Si se siente plano, no sale de mi taller.',
   blurb:
-    'Odio los sitios aburridos. Construyo PWAs, tiendas, sitios con carácter y piezas 3D que la gente quiere explorar — no solo listar.',
+    'Odio los sitios aburridos. Construyo productos que se sienten vivos: PWAs, tiendas, plataformas y piezas 3D donde tipografía, movimiento y atmósfera cuentan la historia — no un catálogo de enlaces.',
   location: 'México',
   email: 'alberto_glez04@hotmail.com',
   github: 'https://github.com/Darckmoud58',
@@ -18,14 +18,14 @@ export const site = {
     'PWA',
     'Three.js',
     'GSAP',
+    'WebGL',
     'MongoDB',
     'Supabase',
     'Docker',
-    'CSS creativo',
   ],
   stats: [
-    { value: '20+', label: 'repos públicos y privados' },
-    { value: '12+', label: 'productos lanzados' },
-    { value: 'Web→3D', label: 'de flat a vivo' },
+    { value: '20+', label: 'repos en batalla' },
+    { value: '12+', label: 'productos en el aire' },
+    { value: '3D', label: 'de flat a vivo' },
   ],
 } as const

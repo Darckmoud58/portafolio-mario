@@ -6,9 +6,10 @@ export function Marquee() {
     'Experiencias 3D',
     'Laravel',
     'Next.js',
-    'Juegos kiosco',
+    'Logo reveals',
     'Ultron',
     'Diseño vivo',
+    'WebGL',
   ]
   const line = [...items, ...items]
 

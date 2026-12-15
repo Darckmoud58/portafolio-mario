@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { site } from '../data/site'
 
 const links = [
@@ -8,8 +9,17 @@ const links = [
 ]
 
 export function Nav() {
+  const [scrolled, setScrolled] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
   return (
-    <header className="nav">
+    <header className={`nav${scrolled ? ' is-scrolled' : ''}`}>
       <a className="nav-brand" href="#top" data-cursor="grow">
         {site.name.split(' ')[0]}
         <span>.</span>
@@ -28,7 +38,7 @@ export function Nav() {
         rel="noreferrer"
         data-cursor="grow"
       >
-        GitHub
+        GitHub ↗
       </a>
     </header>
   )

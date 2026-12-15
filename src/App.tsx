@@ -1,5 +1,6 @@
-import { lazy, Suspense } from 'react'
+import { lazy, Suspense, useCallback, useState } from 'react'
 import { CustomCursor } from './components/CustomCursor'
+import { Intro } from './components/Intro'
 import { Nav } from './components/Nav'
 import { Hero } from './components/Hero'
 import { Marquee } from './components/Marquee'
@@ -8,6 +9,7 @@ import { Stack } from './components/Stack'
 import { About } from './components/About'
 import { Contact } from './components/Contact'
 import { useRoute, type PlayId } from './router'
+import { useReveal } from './hooks/useReveal'
 
 const Filo = lazy(() => import('./experiences/Film').then((m) => ({ default: m.Filo })))
 const Peso = lazy(() => import('./experiences/Film').then((m) => ({ default: m.Peso })))
@@ -29,6 +31,31 @@ function Play({ id }: { id: PlayId }) {
   return <Ola />
 }
 
+function Home() {
+  const [armed, setArmed] = useState(false)
+  const onIntroDone = useCallback(() => setArmed(true), [])
+  useReveal(armed)
+
+  return (
+    <>
+      {!armed && <Intro onDone={onIntroDone} />}
+      <Nav />
+      <main className={armed ? 'site-armed' : 'site-waiting'}>
+        <Hero armed={armed} />
+        <Marquee />
+        <div data-reveal>
+          <Work />
+        </div>
+        <div data-reveal>
+          <Stack />
+        </div>
+        <About />
+        <Contact />
+      </main>
+    </>
+  )
+}
+
 export default function App() {
   const route = useRoute()
 
@@ -36,17 +63,7 @@ export default function App() {
     <>
       <CustomCursor />
       {route === 'home' ? (
-        <>
-          <Nav />
-          <main>
-            <Hero />
-            <Marquee />
-            <Work />
-            <Stack />
-            <About />
-            <Contact />
-          </main>
-        </>
+        <Home />
       ) : (
         <Suspense fallback={<div className="exp-loading">Cargando la pieza…</div>}>
           <Play id={route} />

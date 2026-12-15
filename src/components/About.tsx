@@ -3,7 +3,7 @@ import { site } from '../data/site'
 export function About() {
   return (
     <section className="about" id="about">
-      <div className="about-grid">
+      <div className="about-grid" data-reveal>
         <div>
           <p className="eyebrow">Sobre mí</p>
           <h2>
@@ -15,9 +15,18 @@ export function About() {
         <div className="about-copy">
           <p>{site.blurb}</p>
           <p>
-            PWAs, e-commerce, sitios Angular, piezas visuales y un ente local (Ultron) con HUD 3D.
-            Tipografía con intención, movimiento con propósito, cero relleno.
+            Del e-commerce al kiosco, de Angular a WebGL. También construyo{' '}
+            <strong>Ultron</strong>, mi ente local con HUD 3D. Tipografía con intención,
+            movimiento con propósito, cero relleno.
           </p>
+          <ul className="about-stats">
+            {site.stats.map((s) => (
+              <li key={s.label}>
+                <strong>{s.value}</strong>
+                <span>{s.label}</span>
+              </li>
+            ))}
+          </ul>
           <p className="about-loc">
             {site.location} · @{site.handle}
           </p>
