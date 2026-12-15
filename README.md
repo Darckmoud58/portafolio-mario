@@ -2,7 +2,8 @@
 
 Portafolio interactivo (React + Three.js + GSAP). Minimal, con escena orbital 3D y catálogo de sitios / sistemas / PWAs.
 
-**GitHub:** [Darckmoud58](https://github.com/Darckmoud58)
+**GitHub:** [Darckmoud58/portafolio-mario](https://github.com/Darckmoud58/portafolio-mario)  
+**Live:** https://portafolio-mario-three.vercel.app
 
 ## Desarrollo
 
