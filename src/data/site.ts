@@ -3,6 +3,7 @@ export const site = {
   handle: 'Darckmoud58',
   role: 'Ingeniero de experiencias web',
   tagline: 'Si se siente plano, no sale de mi taller.',
+  essence: 'Scroll como guión. Timeline única. Atmósfera primero. Control después.',
   blurb:
     'Odio los sitios aburridos. Construyo productos que se sienten vivos: PWAs, tiendas, plataformas y piezas 3D donde tipografía, movimiento y atmósfera cuentan la historia — no un catálogo de enlaces.',
   location: 'México',

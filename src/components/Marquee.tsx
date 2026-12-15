@@ -1,15 +1,15 @@
 export function Marquee() {
   const items = [
-    'PWAs',
-    'E-commerce',
-    'Sitios Angular',
-    'Experiencias 3D',
-    'Laravel',
-    'Next.js',
-    'Logo reveals',
-    'Ultron',
-    'Diseño vivo',
+    'Odio lo plano',
+    'Timeline única',
+    'Scroll = guión',
+    'Atmósfera',
     'WebGL',
+    'PWAs',
+    'Logo reveals',
+    'Control después',
+    'Ultron',
+    'Taller vivo',
   ]
   const line = [...items, ...items]
 

@@ -107,6 +107,20 @@ export const projects: Project[] = [
     accent: '#8b7cff',
   },
   {
+    id: 'taller',
+    title: 'Taller',
+    subtitle: 'Manifiesto del oficio',
+    description:
+      'Scroll = guión. Cuatro actos tipográficos que definen cómo construimos: ritmo, materia y control después del climax.',
+    year: '2026',
+    stack: ['GSAP', 'ScrollTrigger', 'React'],
+    visibility: 'public',
+    kind: 'web',
+    live: '/play/taller',
+    featured: true,
+    accent: '#4fd4ff',
+  },
+  {
     id: 'filo',
     title: 'Filo',
     subtitle: 'El tipo y el objeto',

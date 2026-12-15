@@ -4,10 +4,12 @@ import { Intro } from './components/Intro'
 import { Nav } from './components/Nav'
 import { Hero } from './components/Hero'
 import { Marquee } from './components/Marquee'
+import { Essence } from './components/Essence'
 import { Work } from './components/Work'
 import { Stack } from './components/Stack'
 import { About } from './components/About'
 import { Contact } from './components/Contact'
+import { ScrollRail } from './components/ScrollRail'
 import { useRoute, type PlayId } from './router'
 import { useReveal } from './hooks/useReveal'
 
@@ -19,6 +21,7 @@ const Rosa = lazy(() => import('./experiences/Rosa').then((m) => ({ default: m.R
 const Anillo = lazy(() => import('./experiences/Anillo').then((m) => ({ default: m.Anillo })))
 const Ola = lazy(() => import('./experiences/Ola').then((m) => ({ default: m.Ola })))
 const Logo = lazy(() => import('./experiences/Logo').then((m) => ({ default: m.Logo })))
+const Taller = lazy(() => import('./experiences/Taller').then((m) => ({ default: m.Taller })))
 
 function Play({ id }: { id: PlayId }) {
   if (id === 'filo') return <Filo />
@@ -28,6 +31,7 @@ function Play({ id }: { id: PlayId }) {
   if (id === 'rosa') return <Rosa />
   if (id === 'anillo') return <Anillo />
   if (id === 'logo') return <Logo />
+  if (id === 'taller') return <Taller />
   return <Ola />
 }
 
@@ -40,9 +44,11 @@ function Home() {
     <>
       {!armed && <Intro onDone={onIntroDone} />}
       <Nav />
+      <ScrollRail />
       <main className={armed ? 'site-armed' : 'site-waiting'}>
         <Hero armed={armed} />
         <Marquee />
+        <Essence />
         <div data-reveal>
           <Work />
         </div>
