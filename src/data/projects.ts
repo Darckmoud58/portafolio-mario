@@ -173,7 +173,7 @@ export const projects: Project[] = [
     visibility: 'public',
     kind: 'web',
     repo: 'https://github.com/Darckmoud58/rosa-particulas',
-    live: '/play/rosa',
+    live: 'https://rosa-particulas.vercel.app',
     featured: true,
     accent: '#ff3b55',
   },
