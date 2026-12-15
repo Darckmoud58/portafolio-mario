@@ -8,6 +8,7 @@ export const plays = {
   '/play/rosa': 'rosa',
   '/play/anillo': 'anillo',
   '/play/ola': 'ola',
+  '/play/logo': 'logo',
 } as const
 
 export type PlayId = (typeof plays)[keyof typeof plays]

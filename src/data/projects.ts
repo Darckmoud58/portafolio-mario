@@ -163,6 +163,20 @@ export const projects: Project[] = [
     accent: '#4d8cff',
   },
   {
+    id: 'logo-reveal',
+    title: 'Logo',
+    subtitle: 'Revelación de marca',
+    description:
+      'Intro cinematográfica: partículas forman el monograma, barrido de luz y bloom. Clic o R reinicia. Lista para tu SVG.',
+    year: '2026',
+    stack: ['Canvas', 'GSAP', 'React'],
+    visibility: 'public',
+    kind: 'web',
+    live: '/play/logo',
+    featured: true,
+    accent: '#ffd0dc',
+  },
+  {
     id: 'rosa',
     title: 'Rosa',
     subtitle: 'I love you · 117 idiomas',

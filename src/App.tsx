@@ -16,6 +16,7 @@ const Sala = lazy(() => import('./experiences/Sala').then((m) => ({ default: m.S
 const Rosa = lazy(() => import('./experiences/Rosa').then((m) => ({ default: m.Rosa })))
 const Anillo = lazy(() => import('./experiences/Anillo').then((m) => ({ default: m.Anillo })))
 const Ola = lazy(() => import('./experiences/Ola').then((m) => ({ default: m.Ola })))
+const Logo = lazy(() => import('./experiences/Logo').then((m) => ({ default: m.Logo })))
 
 function Play({ id }: { id: PlayId }) {
   if (id === 'filo') return <Filo />
@@ -24,6 +25,7 @@ function Play({ id }: { id: PlayId }) {
   if (id === 'sala') return <Sala />
   if (id === 'rosa') return <Rosa />
   if (id === 'anillo') return <Anillo />
+  if (id === 'logo') return <Logo />
   return <Ola />
 }
 
