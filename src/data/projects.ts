@@ -165,13 +165,14 @@ export const projects: Project[] = [
   {
     id: 'rosa',
     title: 'Rosa',
-    subtitle: 'Florece en caracteres',
+    subtitle: 'Partículas que florecen',
     description:
-      'La flor se arma con letras. El puntero la mueve y un clic la vuelve a abrir.',
+      'Rosa 3D en WebGL: miles de partículas y shaders GLSL abren la flor en tiempo real. Arrastra, orbitá, reinicia.',
     year: '2026',
-    stack: ['Canvas', 'React'],
+    stack: ['Three.js', 'React', 'GLSL'],
     visibility: 'public',
     kind: 'web',
+    repo: 'https://github.com/Darckmoud58/rosa-particulas',
     live: '/play/rosa',
     featured: true,
     accent: '#ff3b55',
